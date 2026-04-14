@@ -1,0 +1,14 @@
+# Bỏ qua thư mục môi trường ảo
+venv/
+env/
+
+# Bỏ qua các file rác của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua dữ liệu chứng khoán (vì nó tự tải lại được)
+data/raw/*.csv
+data/processed/*.csv
+
+# Bỏ qua các file AI Model quá nặng (nếu GitHub không cho phép file > 100MB)
+# models/saved/*.keras
